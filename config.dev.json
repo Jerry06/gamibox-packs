@@ -1,18 +1,14 @@
 {
   "schema": 1,
-  "packs": {
-    "12": {
-      "base": "12-e71c28ba",
-      "rev": 1,
-      "url": "https://raw.githubusercontent.com/Jerry06/gamibox-packs/main/packs/12-e71c28ba-r1.pck",
-      "size": 961940,
-      "sha256": "8f36e05dc281f0ea10bddfdc902e424fe831235997a96367aa316e5502852ee3",
-      "sig": "d0FhvOIckDJznpKtugqXdPTqhZJFNQIGorRmNPsNTYtCaKrHLo4LGweaTcqITWlwKyYqLvGef+d/IVu+xOFoHds/CFIEjqJ1jG8AuQKl9jpfWKUh54Am03+TsxHAafRRZ48qnoVGkJPnH9hWnyhhXnlK+fNhlPLqFTlCO1xKHtOhIUYbqiq+O0e0ueXBWnOL+Hs0Zwhs+vFcrFy7VMy48VliOF/9Tf+GuLrQbhztofQGK5xtunszokwgK66v1B6kHmmUaVDH8ECK9C83+rY6EfD3LjdBeLMxU3XAnLW8aG++mCYlyNwx3w8KkBV+v08h/CxgwBnVMrIG+41KG/WHaSr1L+gHYKJJ+KlgBJbA6yvVpCdwAILzmaJKen7xx5fCRTxHHL6HStoUkczQnVYeDOVnydAOLIltUc3WjEKuIZMqA2gLEN3/cVaY27n2w4Xf9UMUNUHxBfdGvWFXc/9rYp23akgVKNDTA8Z58b+cuEE9XaOZdgROV5qdBW3EgnHL"
+  "packs": {},
+  "games": {
+    "jam": {
+      "on": false
     }
   },
-  "games": {
-    "ice": {
-      "on": true
+  "ads": {
+    "places": {
+      "*.hint": false
     }
   }
 }
