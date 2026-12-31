@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "packs": {
+    "22": {
+      "base": "22-95ab0fa0",
+      "rev": 1,
+      "url": "https://raw.githubusercontent.com/Jerry06/gamibox-packs/main/packs/22-95ab0fa0-r1.pck",
+      "size": 8947812,
+      "sha256": "5be2f90ea47e622e7e651fab1d9afa93f5cb48d19567d8f767ceea966774b65a",
+      "sig": "Ulpj9pi48F1eY0ZTZEFScegBBwuDG6xpvBOGs9clGT/4l+Z/z0MMUPYHXo6uKwGwmT4Z4YO+ap8jHoaFrA5WUa85CZMn6AlOCRSri25ZJKldsGNxLoikmzudrOKhSowI+oyGTTn3X/04p5XTP63eyNQUzKouGdImK2huUsiGPu87mwhkRfur+EE6sQ1ZMcviVsNJkApAhrY+tNWC31UoMmWcz22aGhahzMIv3WKppViBm5ljxknjbLiD2/QwiShy5sk2X65h7XY743NirAX7pUe3wnGo6FBVdg4tYYFkVcuHjN/H8sSY3wduE1JL1FEkLmhY9TUwy2t5ay96ZnTKOxxIQKhn7CVcAs5HxlNvxuR7QqBxKWNNysLO7VMmG2bt+/yQ7D2hX5oHrlYQgcnFhBOamZXerMf8IiclL5LqXhZ20fxpZ6oyfaP46U0O9T55IheAhw+urWQVNizb7pMxv4PzSgneuLupflrMjHc4GJLlyyLn92XfZ/N2SagBQhCD"
+    }
+  }
+}
